@@ -15,9 +15,9 @@ jobs:
     runs-on: ubuntu-24.04 # Python 3.8 is not available on ubuntu-latest (26.04)
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v3.7.0
       - name: Set up python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v4.9.1
         with:
           python-version: 3.8
       - name: Bootstrap poetry
@@ -35,9 +35,9 @@ jobs:
       TEST_SQUARE_REPORTING: ${{ secrets.TEST_SQUARE_REPORTING }}
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v3.7.0
       - name: Set up python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v4.9.1
         with:
           python-version: 3.8
       - name: Bootstrap poetry
@@ -55,9 +55,9 @@ jobs:
     runs-on: ubuntu-24.04 # Python 3.8 is not available on ubuntu-latest (26.04)
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v3.7.0
       - name: Set up python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v4.9.1
         with:
           python-version: 3.8
       - name: Bootstrap poetry
