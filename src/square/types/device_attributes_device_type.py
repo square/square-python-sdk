@@ -2,4 +2,6 @@
 
 import typing
 
-DeviceAttributesDeviceType = typing.Union[typing.Literal["TERMINAL", "HANDHELD"], typing.Any]
+DeviceAttributesDeviceType = typing.Union[
+    typing.Literal["TERMINAL", "REGISTER", "IOS", "ANDROID", "HANDHELD", "KIOSK", "SOLO_STATION"], typing.Any
+]

@@ -2,4 +2,19 @@
 
 import typing
 
-ApplicationType = typing.Literal["TERMINAL_API"]
+ApplicationType = typing.Union[
+    typing.Literal[
+        "SQUARE_POS",
+        "RETAIL",
+        "RESTAURANT",
+        "INVOICES",
+        "APPOINTMENTS",
+        "KDS",
+        "TERMINAL_API",
+        "READER_SDK",
+        "FNB_KIOSK",
+        "KIOSK",
+        "SQUID_KIOSK",
+    ],
+    typing.Any,
+]

@@ -15,3 +15,6 @@ README.md
 .fern/replay.lock
 .fern/replay.yml
 .gitattributes
+
+# Keep the license; generation from Buildkite deleted it in the 2026-12-16 release.
+LICENSE
